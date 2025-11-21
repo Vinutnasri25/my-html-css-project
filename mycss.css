@@ -1,0 +1,95 @@
+ <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Navbar Styling */
+    .nav-link {
+      position: relative;
+      color: #000;
+      transition: all 0.3s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      width: 0%;
+      background-color: #0d6efd;
+      transition: all 0.3s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("https://img.freepik.com/premium-photo/close-up-medical-stethoscope-background-studio-photo-top-view_1026950-97551.jpg") center center/cover no-repeat;
+      background-color: #0d6efd;
+      background-blend-mode: overlay;
+      padding: 100px 0 50px;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-box {
+      border-radius: 10px;
+      padding: 20px;
+      height: 100%;
+    }
+
+
+.service-card,
+.department-card {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+.service-card:hover,
+.department-card:hover {
+  background-color: #e8f1ff;
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.2);
+}
+.service-card:hover h5,
+.service-card:hover p,
+.department-card:hover h5,
+.department-card:hover p {
+  color: #000 !important;
+}
+.service-card i,
+.department-card i {
+  font-size: 40px;
+  color: #0d6efd;
+  margin-bottom: 10px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.service-card:hover i,
+.department-card:hover i {
+  color: #000 !important;
+  transform: scale(1.2);
+}
+
+/* Gallery Image */
+.gallery-img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+    </style>
+
